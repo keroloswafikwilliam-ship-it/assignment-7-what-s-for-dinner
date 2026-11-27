@@ -1,0 +1,349 @@
+.nav-left-side .nav-icon {
+
+    background-color: #fe4526;
+    padding: 12px;
+    border-radius: 30px;
+}
+
+.nav-icon i {
+    color: white;
+    font-size: 20px;
+}
+
+.nav-icon-text p {
+    font-size: 14px;
+    color: #7d7282;
+}
+
+.nav-right-icon img {
+    width: 40px;
+    border-radius: 30px;
+    border: 2px solid #ffb86a;
+}
+
+.nav-right-side i {
+    color: #4a5565;
+}
+
+.nav-icons i {
+    transition: color 0.2s;
+}
+
+.nav-icons:hover i {
+    color: #fd3c2d;
+}
+
+.meals-section {
+    background-color: #fefae9;
+}
+
+.reviews i {
+    color: #fdc700;
+}
+
+.reviews {
+    background-color: white;
+    padding: 10px;
+    top: 40px;
+    left: 40px;
+    border-radius: 20px;
+}
+
+.reviews span {
+    font-size: 14px;
+    color: #fd3c2d;
+}
+
+.receipe-img {
+
+    height: 500px;
+    overflow: hidden;
+    background-image: url(../Images/photo-1455619452474-d2be8b1e70cd.avif);
+    background-size: cover;
+    background-color: teal;
+    border-bottom-left-radius: 20px;
+    border-top-left-radius: 20px;
+}
+
+.time {
+    background-color: #f3f2f2f3;
+    padding: 30px;
+    border-radius: 20px;
+    bottom: 40px;
+    left: 60px;
+}
+
+.clock i {
+    font-size: 25px;
+    color: #ff6900;
+}
+
+.clock p {
+    font-size: 15px;
+    color: #717887;
+}
+
+.cook-time i {
+    font-size: 25px;
+    color: #fb2c36;
+}
+
+.cook-time p {
+    font-size: 15px;
+    color: #717887;
+}
+
+.people i {
+    font-size: 25px;
+    color: #2b7fff;
+}
+
+.people p {
+    font-size: 15px;
+    color: #717887;
+}
+
+
+
+.steps-title .span1 {
+    color: #028338;
+    background-color: #dbfce7;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.steps-title .span2 {
+    color: #1f50e7;
+    background-color: #dbeafe;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.left-side p {
+    color: #545f6e;
+    font-size: 18px;
+}
+
+.right-side button {
+    background-color: #ffedd4;
+    color: #f54a00;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    transition: background-color 0.3s;
+}
+
+.buttons:hover button {
+    background-color: #ffd6a4;
+}
+
+.all-steps {
+    background-color: white;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+
+
+.nav-item .ingredients {
+    color: #f5510a !important;
+}
+
+.nav-item .instructions {
+    color: #6a7282 !important;
+
+
+}
+
+
+
+.nav-link.active {
+
+    border-color: transparent !important;
+
+    color: #f54a00 !important;
+    border-bottom: 3px solid #f54a00 !important;
+    font-weight: bold;
+
+
+}
+
+.nav-link:hover {
+    border: 0;
+    border-bottom: none;
+    transition: none;
+    transform: none !important;
+}
+
+.nav-item button {
+    color: #6a7282 !important;
+}
+
+.nav-item1 button {
+    color: #6a7282 !important;
+}
+
+
+.nav-item:hover button {
+
+    color: #364050 !important;
+}
+
+.navs {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.ingredients-list ul {
+    list-style: none;
+}
+
+.first-step {
+    width: 35px;
+    height: 35px;
+    background-color: #ff6900;
+    color: white;
+    padding: 10px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+.ingredients-list span {
+    color: #364153;
+}
+
+.ingredients-list {
+    background-color: #fffaec;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.cook-step1 {
+
+    background-color: #ff6900;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+
+}
+
+.calories {
+    background-color: #f9fafb;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.benefit1-logo .cal-icon {
+    background-color: #ffedd4;
+    color: #f54a00;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+
+.protein {
+    background-color: #f9fafb;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.benefit2-logo .pro-icon {
+    background-color: #dbeafe;
+    color: #155dfc;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.carp {
+    background-color: #f9fafb;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.benefit3-logo .carp-icon {
+    background-color: #fef9c2;
+    color: #d08700;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.fat {
+    background-color: #f9fafb;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.benefit4-logo .fat-icon {
+    background-color: #ffe2e2;
+    color: #e7000b;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.fiber {
+    background-color: #f9fafb;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.benefit5-logo .fiber-icon {
+    background-color: #dbfce7;
+    color: #00a63e;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.sodium {
+    background-color: #f9fafb;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.benefit6-logo .sodium-icon {
+    background-color: #fce7f3;
+    color: #e60076;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.tip {
+    background-color: #fffbeb;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 5px solid #ffb900;
+}
+
+.tip-icon {
+    width: 20px;
+    height: 20px;
+    background-color: #e17100;
+    color: white;
+    padding: 5px;
+    border-radius: 30px;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+#tips-tab-pane {
+    border-bottom: 1px solid #e5e7eb !important;
+}
+
+.try {
+    background-color: #ff4c1c;
+    padding: 15px;
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    border: 0;
+    margin-left: 20px;
+}
